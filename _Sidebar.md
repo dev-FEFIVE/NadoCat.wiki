@@ -1,4 +1,4 @@
-<h1><a href=''>홈</a></h1>
+<h1>홈</a></h1>
 <h1>규칙</h1>
 <ul>
 <li><a href="https://github.com/dev-FEFIVE/NadoCat/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#1-%EC%83%9D%ED%99%9C%EA%B7%9C%EC%B9%99">생활규칙</a></li>
