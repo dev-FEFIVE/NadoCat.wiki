@@ -12,4 +12,8 @@
 <li><a href="https://github.com/dev-FEFIVE/NadoCat/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0#5-pr%EA%B7%9C%EC%B9%99">🗒️PR규칙</a></li>
 </ul>
 <h1>문서</h1>
+<ul>
+<li>📜API 명세서</li>
+<li>🎨디자인</li>
+</ul>
 <h1>회고</h1>
