@@ -20,4 +20,7 @@
 <ul>
 <li><a href="https://github.com/dev-FEFIVE/NadoCat/wiki/%ED%9A%8C%EA%B3%A0-%EB%8B%AC%EB%A0%A5">🏃회고 달력</href></li>
 </ul>
- 
+<h1>멘토링&회의록</h1>
+<ul>
+<li>[8/1:멘토링] 질의응답 & 코드 작성 시 명심해야할 사항들</li>
+</ul>
