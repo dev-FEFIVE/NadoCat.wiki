@@ -13,7 +13,7 @@
 </ul>
 <h1>문서</h1>
 <ul>
-<li><a href="https://prgrms.notion.site/API-7ff9f5b3b1ff4f2ab847eb3535261d52">📜API 명세서</a></li>
+<li><a href="https://prgrms.notion.site/API-7ff9f5b3b1ff4f2ab847eb3535261d52">📜API 명세서(🚧 수정 중)</a></li>
 <li>🎨디자인</li>
 </ul>
 <h1>회고</h1>
