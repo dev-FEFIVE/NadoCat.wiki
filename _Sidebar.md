@@ -27,4 +27,5 @@
 <h1>멘토링</h1>
 <ul>
 <li><a href="https://github.com/dev-FEFIVE/NadoCat/wiki/%5B8-1%5D-%EC%A7%88%EC%9D%98%EC%9D%91%EB%8B%B5-&-%EC%BD%94%EB%93%9C-%EC%9E%91%EC%84%B1-%EC%8B%9C-%EB%AA%85%EC%8B%AC%ED%95%B4%EC%95%BC%ED%95%A0-%EC%82%AC%ED%95%AD%EB%93%A4">[8/1] 코드 작성 시 명심해야할 사항들</a></li>
+<li><a href="https://github.com/dev-FEFIVE/NadoCat/wiki/%5B8-8%5D-%ED%81%B4%EB%A6%B0%EC%BD%94%EB%93%9C-%EB%A6%AC%EC%95%A1%ED%8A%B8-%E5%A4%96">[8/8] 클린코드 리액트 外</a></li>
 </ul>
