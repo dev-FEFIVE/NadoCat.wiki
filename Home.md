@@ -22,5 +22,7 @@
 </tr>
   </tbody>
 </table>
+### Docs
+- <a href="https://dbdiagram.io/d/%EB%82%98%EC%9E%88%EA%B3%A0-66a0a0908b4bb5230e30554e">ERD-dbdiagram</a>
 
 
