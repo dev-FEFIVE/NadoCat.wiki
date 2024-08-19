@@ -25,5 +25,5 @@
 
 ## Docs
 - <a href="https://dbdiagram.io/d/%EB%82%98%EC%9E%88%EA%B3%A0-66a0a0908b4bb5230e30554e">ERD-dbdiagram</a>
-- <a href="https://prgrms.notion.site/API-7ff9f5b3b1ff4f2ab847eb3535261d52">API 명세서</a>
+- <a href="https://prgrms.notion.site/API-7ff9f5b3b1ff4f2ab847eb3535261d52">API 명세서(8/19 updated)</a>
 
