@@ -14,7 +14,7 @@
 <h1>문서</h1>
 <ul>
 <li><a href="https://prgrms.notion.site/API-7ff9f5b3b1ff4f2ab847eb3535261d52">📜API 명세서(🚧 수정 중)</a></li>
-<li>🎨디자인</li>
+<li><a href="https://www.figma.com/design/ARt4HO5NcattH1fnsuUILi/%EB%82%98%EB%8F%84%EC%9E%88%EC%96%B4%EA%B3%A0%EC%96%91%EC%9D%B4?node-id=0-1&node-type=CANVAS&t=sLhIuNPfo3DsABIP-0">🎨디자인</a></li>
 </ul>
 <h1>회고</h1>
 <ul>
